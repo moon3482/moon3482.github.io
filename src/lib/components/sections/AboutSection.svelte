@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { themeStore } from '$lib/stores/Theme.svelte';
-	import { entryPointStore } from '$lib/stores/EntryPoint.svelte';
+	import { themeStore } from '#lib/stores/Theme.svelte.ts';
+	import { entryPointStore } from '#lib/stores/EntryPoint.svelte.ts';
 	import Icon from '../common/Icon.svelte';
 	import type { Career } from '../../../types';
-	import { calculateDuration } from '$lib/util/DateCalculater';
+	import { calculateDuration } from '#lib/util/DateCalculater.ts';
 
 	// 현재 모드에 따라 섹션 표시 여부 결정
 	let showMobile = $derived(!entryPointStore.entryPoint || entryPointStore.entryPoint === 'mobile');

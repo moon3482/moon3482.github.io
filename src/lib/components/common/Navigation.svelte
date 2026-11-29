@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ThemeToggle from '$lib/components/common/ThemeToggle.svelte';
+	import ThemeToggle from '#lib/components/common/ThemeToggle.svelte';
 	import type { Menu } from '../../../types';
 	import Icon from './Icon.svelte';
 

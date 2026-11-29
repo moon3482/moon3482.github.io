@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { entryPointStore } from '$lib/stores/EntryPoint.svelte';
+	import { entryPointStore } from '#lib/stores/EntryPoint.svelte.ts';
 	import { ProjcetType, Role, type Project } from '../../types';
 	import ProjectCard from './ProjectCard.svelte';
 	import ProjectDetail from './ProjectDetail.svelte';

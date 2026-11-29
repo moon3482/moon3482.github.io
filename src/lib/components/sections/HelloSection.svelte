@@ -1,5 +1,5 @@
 <script>
-	import { themeStore } from '$lib/stores/Theme.svelte';
+	import { themeStore } from '#lib/stores/Theme.svelte.ts';
 	let isDarkMode = $derived(themeStore.theme === 'dark');
 </script>
 

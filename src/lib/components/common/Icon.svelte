@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { themeStore } from '$lib/stores/Theme.svelte';
+	import { themeStore } from '#lib/stores/Theme.svelte.ts';
 
 	const {
 		src,

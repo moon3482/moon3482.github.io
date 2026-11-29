@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { projectStore } from '$lib/stores/Project.svelte';
+	import { projectStore } from '#lib/stores/Project.svelte.ts';
 	import { type Project } from '../../../types';
 	import ProjectList from '../ProjectList.svelte';
 	const projects: Project[] = [

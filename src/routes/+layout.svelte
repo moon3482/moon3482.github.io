@@ -1,7 +1,7 @@
 <script lang="ts">
 	import '../app.css';
-	import favicon_dark from '$lib/assets/favicon_dark.svg';
-	import favicon_light from '$lib/assets/favicon_light.svg';
+	import favicon_dark from '#lib/assets/favicon_dark.svg';
+	import favicon_light from '#lib/assets/favicon_light.svg';
 
 	let { children } = $props();
 </script>
