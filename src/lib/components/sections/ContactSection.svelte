@@ -4,7 +4,7 @@
 
 <section id="contact" class="flex min-h-screen items-center justify-center">
 	<div class="text-center">
-		<h1 class="mb-8 text-6xl font-bold">Contact</h1>
+		<h2 class="mb-8 text-6xl font-bold">Contact</h2>
 		<div class="flex flex-col gap-3">
 			<div class="flex items-center gap-3">
 				<Icon
@@ -13,7 +13,9 @@
 					alt="email icon"
 					size="size-10"
 				/>
-				<p class="text-xl font-bold sm:text-2xl">moon3482@naver.com</p>
+				<a href="mailto:moon3482@naver.com"
+					><p class="text-xl font-bold sm:text-2xl">moon3482@naver.com</p></a
+				>
 			</div>
 			<div class="flex items-center gap-3">
 				<Icon

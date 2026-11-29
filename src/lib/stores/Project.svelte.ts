@@ -1,17 +1,5 @@
 import { ProjcetType, type Project } from '../../types';
-
-// 안전한 JSON 파싱 함수
-function safeJsonParse<T>(jsonString: string | undefined, fallback: T): T {
-	if (!jsonString || jsonString.trim() === '') {
-		return fallback;
-	}
-	try {
-		return JSON.parse(jsonString);
-	} catch (error) {
-		console.warn('JSON parse error:', error);
-		return fallback;
-	}
-}
+import { safeJsonParse } from '../util/safeJsonParse';
 
 // 시크릿 JSON에는 projectType이 없으므로, 어느 환경변수에서 왔는지로 채운다.
 function loadProjects(jsonString: string | undefined, projectType: ProjcetType): Project[] {

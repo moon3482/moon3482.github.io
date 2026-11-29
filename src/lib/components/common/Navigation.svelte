@@ -16,11 +16,11 @@
 	}
 </script>
 
-<div
+<header
 	class="fixed top-0 z-50 flex h-17 w-full flex-row-reverse flex-nowrap items-center bg-white/80 px-6 backdrop-blur-sm md:flex-row md:justify-end md:px-8 lg:px-16 dark:bg-black/80"
 >
 	<!-- Desktop Menu -->
-	<div class="hidden flex-nowrap md:flex">
+	<nav aria-label="Main" class="hidden flex-nowrap md:flex">
 		{#each menus as menu (menu.id)}
 			<button
 				type="button"
@@ -51,7 +51,7 @@
 				/>
 			</span>
 		</a>
-	</div>
+	</nav>
 
 	<!-- Mobile Hamburger Button -->
 	<button
@@ -75,12 +75,12 @@
 	</button>
 
 	<ThemeToggle />
-</div>
+</header>
 
 <!-- Mobile Menu Dropdown -->
 {#if isMenuOpen}
 	<div class="fixed top-17 left-0 z-40 w-full bg-white shadow-lg md:hidden dark:bg-black">
-		<div class="flex flex-col">
+		<nav aria-label="Main (mobile)" class="flex flex-col">
 			{#each menus as menu (menu.id)}
 				<button
 					type="button"
@@ -107,6 +107,6 @@
 					loading="eager"
 				/>
 			</a>
-		</div>
+		</nav>
 	</div>
 {/if}

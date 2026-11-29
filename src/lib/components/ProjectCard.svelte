@@ -17,9 +17,9 @@
 		/>
 	</div>
 	<div class="p-4">
-		<h6 class="mb-2 text-xl font-semibold">
+		<h3 class="mb-2 text-xl font-semibold">
 			{project.title}
-		</h6>
+		</h3>
 		<p class="leading-normal font-light">
 			{project.description}
 		</p>

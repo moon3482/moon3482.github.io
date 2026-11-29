@@ -1,27 +1,14 @@
 <script lang="ts">
 	import { entryPointStore } from '#lib/stores/EntryPoint.svelte.ts';
-	import { ProjcetType, Role, type Project } from '../../types';
+	import { projectsForRole, roleForEntryPoint } from '#lib/util/projectFilter.ts';
+	import { ProjcetType, type Project } from '../../types';
 	import ProjectCard from './ProjectCard.svelte';
 	import ProjectDetail from './ProjectDetail.svelte';
-
-	let entryPoint = $derived(
-		entryPointStore.entryPoint === 'backend'
-			? Role.Backend
-			: entryPointStore.entryPoint === 'mobile'
-				? Role.Mobile
-				: entryPointStore.entryPoint === 'frontend'
-					? Role.Frontend
-					: Role.Any
-	);
 
 	let { projects = [] }: { projects?: Project[] } = $props();
 	// 루트(/)에서는 전부 보여주고, /mobile·/backend에서는 해당 역할(또는 Any) 프로젝트만 보여준다.
 	let visibleProjects = $derived(
-		entryPoint === Role.Any
-			? projects
-			: projects.filter(
-					(project) => project.role.includes(entryPoint) || project.role.includes(Role.Any)
-				)
+		projectsForRole(projects, roleForEntryPoint(entryPointStore.entryPoint))
 	);
 	let productionProjects = $derived(
 		visibleProjects.filter((project) => project.projectType === ProjcetType.Production)

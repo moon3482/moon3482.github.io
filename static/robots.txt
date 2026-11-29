@@ -1,3 +1,5 @@
-# allow crawling everything by default
+# allow crawling everything by default (search engines and AI crawlers)
 User-agent: *
 Disallow:
+
+Sitemap: https://moon3482.github.io/sitemap.xml

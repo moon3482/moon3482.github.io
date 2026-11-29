@@ -87,9 +87,11 @@
 </script>
 
 <Navigation {selected} {menus} {onSelected} />
-<HelloSection />
-<AboutSection />
-<ProjectsSection />
-<ContactSection />
+<main>
+	<HelloSection />
+	<AboutSection />
+	<ProjectsSection />
+	<ContactSection />
+</main>
 <MoveToTop topMenu={menus[0]} onclick={onSelected} />
 <Footer />
