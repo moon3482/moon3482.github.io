@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "performance-investigation": {
+      "source": "sveltejs/svelte",
+      "commit": "90718c0d8c147d0b6cfbc1a295a461e986c5f1dc",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/performance-investigation/SKILL.md",
+      "computedHash": "68870c69ee18239889469b030b192f415c1cb44665cf730fc3bc2cf66e25b8a1"
+    },
+    "svelte-code-writer": {
+      "source": "sveltejs/ai-tools",
+      "commit": "5c3ad9bac30f332e3e539d0a36a2c7822c44def2",
+      "sourceType": "github",
+      "skillPath": "tools/skills/svelte-code-writer/SKILL.md",
+      "computedHash": "8eccb2e23091d482aeaca1c95db6c5aa34d055ac2d0c9797efbbecbe5a8e4fd0"
+    }
+  }
+}
