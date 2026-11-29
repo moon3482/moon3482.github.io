@@ -12,9 +12,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup Bun
-        uses: oven-sh/setup-bun@v1
+        uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version-file: package.json
 
       - name: Display environment info
         run: |
@@ -28,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: |
           echo "=== Installing dependencies ==="
-          bun install --verbose
+          bun install --frozen-lockfile
           echo "=== Dependency installation complete ==="
 
       - name: Display package versions
@@ -36,6 +36,12 @@ jobs:
           echo "=== Installed Package Versions ==="
           bun pm ls | grep -E "(vite|svelte|tailwindcss)" || true
           echo "=================================="
+
+      - name: Type check
+        run: bun run check
+
+      - name: Lint
+        run: bun run lint
 
       - name: Build
         run: |
