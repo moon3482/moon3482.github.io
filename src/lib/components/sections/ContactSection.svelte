@@ -13,7 +13,7 @@
 					alt="email icon"
 					size="size-10"
 				/>
-				<p class="text-2xl font-bold">moon3482@naver.com</p>
+				<p class="text-xl font-bold sm:text-2xl">moon3482@naver.com</p>
 			</div>
 			<div class="flex items-center gap-3">
 				<Icon
@@ -23,13 +23,13 @@
 					size="size-10"
 				/>
 				<a href="https://open.kakao.com/o/sZlenibe" target="_blank"
-					><p class="text-2xl font-bold">Kakaotalk OpenChat</p></a
+					><p class="text-xl font-bold sm:text-2xl">Kakaotalk OpenChat</p></a
 				>
 			</div>
 			<div class="flex items-center gap-3">
 				<Icon src="/images/logo/LinkedIn_Logo.svg" alt="linkedin icon" size="size-10" />
 				<a href="https://www.linkedin.com/in/chang-kyu-moon-2449b0227/" target="_blank"
-					><p class="text-2xl font-bold">LinkedIn Profile</p></a
+					><p class="text-xl font-bold sm:text-2xl">LinkedIn Profile</p></a
 				>
 			</div>
 			<div class="flex items-center gap-3">
@@ -40,7 +40,7 @@
 					size="size-10"
 				/>
 				<a href="https://www.github.com/choo-choo-moon" target="_blank"
-					><p class="text-2xl font-bold">Github Profile</p></a
+					><p class="text-xl font-bold sm:text-2xl">Github Profile</p></a
 				>
 			</div>
 		</div>

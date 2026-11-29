@@ -17,7 +17,7 @@
 </script>
 
 <div
-	class="fixed top-0 z-50 flex h-17 w-full flex-row-reverse flex-nowrap items-center px-16 md:flex-row md:justify-end"
+	class="fixed top-0 z-50 flex h-17 w-full flex-row-reverse flex-nowrap items-center bg-white/80 px-6 backdrop-blur-sm md:flex-row md:justify-end md:px-8 lg:px-16 dark:bg-black/80"
 >
 	<!-- Desktop Menu -->
 	<div class="hidden flex-nowrap md:flex">
@@ -30,7 +30,8 @@
 				class:dark:border-b-white={menu.id === selected.id}
 				onclick={() => onSelected(menu)}
 			>
-				<p class="m-5 w-[100px] text-center font-bold">{menu.label}</p>
+				<!-- md(태블릿)에서는 메뉴 폭을 줄여야 한 줄에 들어간다. -->
+				<p class="mx-2 my-5 w-[84px] text-center font-bold lg:m-5 lg:w-[100px]">{menu.label}</p>
 			</button>
 		{/each}
 		<a
@@ -39,7 +40,7 @@
 			rel="noopener noreferrer"
 			class="flex cursor-pointer transition-colors"
 		>
-			<span class="m-5 flex w-[100px] gap-1">
+			<span class="mx-2 my-5 flex w-[84px] gap-1 lg:m-5 lg:w-[100px]">
 				<span class="text-center font-bold">Blog</span>
 				<Icon
 					src="/images/icon/New_Window_Icon_Light.svg"
