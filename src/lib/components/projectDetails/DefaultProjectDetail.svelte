@@ -16,7 +16,6 @@
 	<ProjectBadge projectType={project.projectType} />
 	<ProjectHeader title={project.title} subtitle={project.description} />
 
-
 	<ImageCarousel images={project.images || []} altPrefix={project.title} />
 	<ProjectDescription description={project.description} />
 	<ContributorsList contributors={project.contribute} />

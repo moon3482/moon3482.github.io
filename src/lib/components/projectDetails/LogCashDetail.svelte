@@ -15,7 +15,6 @@
 	<ProjectBadge projectType={project.projectType} />
 	<ProjectHeader title="LogCash" subtitle="외화거래 일지 작성 애플리케이션" />
 
-
 	<ImageCarousel images={project.images || []} altPrefix={project.title} />
 	<ProjectDescription description={project.description} />
 

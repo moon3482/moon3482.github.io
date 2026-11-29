@@ -16,7 +16,6 @@
 	<ProjectBadge projectType={project.projectType} />
 	<ProjectHeader title="Fantry" subtitle="한정판 아이돌 굿즈 중고거래 플랫폼" />
 
-
 	<ImageCarousel images={project.images || []} altPrefix={project.title} />
 	<ProjectDescription description={project.description} />
 	<!-- Key Features -->
