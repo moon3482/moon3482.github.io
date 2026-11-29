@@ -33,19 +33,21 @@
 				<p class="m-5 w-[100px] text-center font-bold">{menu.label}</p>
 			</button>
 		{/each}
-		<a href="https://velog.io/@charlie_moon/posts" target="_blank"
-			><button
-				type="button"
-				class="m-5 flex w-[100px] cursor-pointer gap-1 border-0 transition-colors"
-			>
-				<p class=" text-center font-bold">Blog</p>
+		<a
+			href="https://velog.io/@charlie_moon/posts"
+			target="_blank"
+			rel="noopener noreferrer"
+			class="flex cursor-pointer transition-colors"
+		>
+			<span class="m-5 flex w-[100px] gap-1">
+				<span class="text-center font-bold">Blog</span>
 				<Icon
 					src="/images/icon/New_Window_Icon_Light.svg"
 					darkSrc="/images/icon/New_Window_Icon_Dark.svg"
 					alt="open blog on new window icon"
 					size="size-5"
 				/>
-			</button>
+			</span>
 		</a>
 	</div>
 
@@ -88,19 +90,19 @@
 					<p class="font-bold">{menu.label}</p>
 				</button>
 			{/each}
-			<a href="https://velog.io/@charlie_moon/posts" target="_blank" class="border-0">
-				<button
-					type="button"
-					class="flex w-full cursor-pointer items-center gap-2 border-0 px-4 py-4 text-left transition-colors hover:bg-gray-100 dark:hover:bg-gray-800"
-				>
-					<p class="font-bold">Blog</p>
-					<Icon
-						src="/images/icon/New_Window_Icon_Light.svg"
-						darkSrc="/images/icon/New_Window_Icon_Dark.svg"
-						alt="open blog on new window icon"
-						size="size-5"
-					/>
-				</button>
+			<a
+				href="https://velog.io/@charlie_moon/posts"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="flex w-full cursor-pointer items-center gap-2 px-4 py-4 text-left transition-colors hover:bg-gray-100 dark:hover:bg-gray-800"
+			>
+				<span class="font-bold">Blog</span>
+				<Icon
+					src="/images/icon/New_Window_Icon_Light.svg"
+					darkSrc="/images/icon/New_Window_Icon_Dark.svg"
+					alt="open blog on new window icon"
+					size="size-5"
+				/>
 			</a>
 		</div>
 	</div>
