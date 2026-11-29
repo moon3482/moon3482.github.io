@@ -1,5 +1,4 @@
 <script>
-	import { themeStore } from '$lib/stores/Theme.svelte';
 	import Icon from '../common/Icon.svelte';
 </script>
 

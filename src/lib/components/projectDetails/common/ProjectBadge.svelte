@@ -18,7 +18,7 @@
 		}
 	};
 
-	const config = badgeConfig[projectType];
+	const config = $derived(badgeConfig[projectType]);
 </script>
 
 <div class="mb-4">

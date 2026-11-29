@@ -28,7 +28,7 @@
 		}
 	}
 
-	const ProjectComponent = getProjectComponent(project);
+	const ProjectComponent = $derived(getProjectComponent(project));
 </script>
 
 <FullScreenModal {onClose}>

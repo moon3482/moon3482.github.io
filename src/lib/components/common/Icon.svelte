@@ -10,7 +10,7 @@
 		dropShadowColor = null,
 		url = null
 	} = $props();
-	let imageSrc = $state(src);
+	let imageSrc = $derived(themeStore.theme === 'dark' && darkSrc ? darkSrc : src);
 	const onLoadIcon = (imageElement: HTMLImageElement) => {
 		if (!enableDropShadow) {
 			return;
@@ -67,21 +67,15 @@
 			b = Math.floor(b / opaquePixelCount);
 
 			return { r, g, b };
-		} catch (e) {
+		} catch {
 			return { r: 0, g: 0, b: 0 };
 		}
 	};
-
-	$effect(() => {
-		if (themeStore.theme === 'dark' && darkSrc) {
-			imageSrc = darkSrc;
-		} else {
-			imageSrc = src;
-		}
-	});
 </script>
 
 {#if url}
+	<!-- url은 외부 링크 전용이라 resolve()가 필요 없다 -->
+	<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
 	<a href={url}>
 		<img
 			class={size}

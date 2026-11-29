@@ -4,15 +4,17 @@
 	import Icon from '../common/Icon.svelte';
 	import type { Career } from '../../../types';
 	import { calculateDuration } from '$lib/util/DateCalculater';
-	import { browser } from '$app/environment';
 
 	// 현재 모드에 따라 섹션 표시 여부 결정
-	$: showMobile = !entryPointStore.entryPoint || entryPointStore.entryPoint === 'mobile';
-	$: showBackend = !entryPointStore.entryPoint || entryPointStore.entryPoint === 'backend';
+	let showMobile = $derived(!entryPointStore.entryPoint || entryPointStore.entryPoint === 'mobile');
+	let showBackend = $derived(
+		!entryPointStore.entryPoint || entryPointStore.entryPoint === 'backend'
+	);
 
 	// 안전한 JSON 파싱 함수
+	// 빌드 시점(사전 렌더링)에도 파싱해야 경력이 정적 HTML에 포함된다.
 	function safeJsonParse<T>(jsonString: string | undefined, fallback: T): T {
-		if (!browser || !jsonString || jsonString.trim() === '') {
+		if (!jsonString || jsonString.trim() === '') {
 			return fallback;
 		}
 		try {
@@ -23,19 +25,18 @@
 		}
 	}
 
-	// 환경변수에서 경력 데이터 로드, 없으면 기본값 사용
+	// 환경변수에서 경력 데이터 로드, 없으면 빈 배열
 	const mobileCareers: Array<Career> = safeJsonParse(import.meta.env.VITE_MOBILE_CAREER_DATA, []);
 	const backendCareers: Array<Career> = safeJsonParse(import.meta.env.VITE_BACKEND_CAREER_DATA, []);
 
-	// Reactive statement로 totalCareers 계산
-	$: totalCareers = [
-		...(showMobile ? mobileCareers : []),
-		...(showBackend ? backendCareers : [])
-	].sort((a, b) => {
-		if (a.joining > b.joining) return -1;
-		if (a.joining < b.joining) return 1;
-		return 0;
-	});
+	// 입사일 기준 최신순 정렬
+	let totalCareers = $derived(
+		[...(showMobile ? mobileCareers : []), ...(showBackend ? backendCareers : [])].sort((a, b) => {
+			if (a.joining > b.joining) return -1;
+			if (a.joining < b.joining) return 1;
+			return 0;
+		})
+	);
 </script>
 
 <section id="about" class="relative min-h-screen w-screen">
@@ -74,6 +75,7 @@
 						<ul class="list-disc pl-7">
 							{#each totalCareers as career (career.companyName)}
 								<li>
+									<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
 									<a href={career.companyHomePageUrl} target="_blank"
 										><span class=" font-bold underline">{career.companyName}</span></a
 									>

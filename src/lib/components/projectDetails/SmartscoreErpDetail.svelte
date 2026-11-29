@@ -49,7 +49,7 @@
 				</a>
 			{/if}
 
-			{#each project.depoloy as deploy}
+			{#each project.depoloy as deploy (deploy)}
 				{#if deploy !== Depoloy.Android && deploy !== Depoloy.iOS}
 					<span class="rounded-lg bg-slate-100 px-4 py-2 text-sm font-medium dark:bg-slate-700">
 						{deploy}

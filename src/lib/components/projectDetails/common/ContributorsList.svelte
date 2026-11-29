@@ -8,7 +8,7 @@
 	<div class="mb-8">
 		<h3 class="mb-3 text-2xl font-semibold text-slate-900 dark:text-white">Contributors</h3>
 		<div class="flex flex-wrap gap-4">
-			{#each contributors as contributor}
+			{#each contributors as contributor (contributor.name)}
 				<div class="flex items-center gap-3 rounded-lg bg-slate-100 p-3 dark:bg-slate-700">
 					{#if contributor.thumbnail}
 						<img
@@ -23,6 +23,8 @@
 							<p class="text-sm text-slate-600 dark:text-slate-400">@{contributor.aka}</p>
 						{/if}
 						{#if contributor.url}
+							<!-- 외부 링크라 resolve()가 필요 없다 -->
+							<!-- eslint-disable svelte/no-navigation-without-resolve -->
 							<a
 								href={contributor.url}
 								target="_blank"
@@ -31,6 +33,7 @@
 							>
 								View Profile
 							</a>
+							<!-- eslint-enable svelte/no-navigation-without-resolve -->
 						{/if}
 					</div>
 				</div>

@@ -54,7 +54,7 @@
 				onmouseup={onMouseUp}
 				onmousemove={onMouseMove}
 			>
-				{#each images as image, index}
+				{#each images as image, index (image)}
 					<div class="h-150 min-w-[280px] shrink-0 snap-center md:min-w-[320px]">
 						<div class="h-full">
 							<img
