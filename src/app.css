@@ -7,6 +7,9 @@
 @layer base {
 	body {
 		@apply bg-white text-black dark:bg-black dark:text-white;
+		/* 한글은 단어 단위로 줄바꿈하고, 긴 영문/URL만 필요할 때 끊는다. */
+		word-break: keep-all;
+		overflow-wrap: anywhere;
 	}
 }
 
@@ -22,4 +25,10 @@
 
 @theme {
 	--color-custom-jino-blue: #57b6d6;
+	/* Tailwind 기본 글꼴 목록에 한글 글꼴이 없어 브라우저마다 다른 대체 글꼴을 쓰던 문제를
+	   OS별 한글 글꼴(macOS/iOS, Windows, Android/Linux)을 명시해 맞춘다. */
+	--font-sans:
+		-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Apple SD Gothic Neo',
+		'Malgun Gothic', 'Noto Sans KR', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji',
+		'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
 }
