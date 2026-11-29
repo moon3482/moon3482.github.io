@@ -25,16 +25,17 @@ export type Project = {
 };
 
 export enum ProjcetType {
-	Side,
-	Toy,
-	Production
+	Side = 'Side',
+	Toy = 'Toy',
+	Production = 'Production'
 }
 
+// 값은 시크릿(JSON)에 들어있는 문자열과 같아야 합니다.
 export enum Role {
-	Mobile,
-	Backend,
-	Frontend,
-	Any
+	Mobile = 'Mobile',
+	Backend = 'Backend',
+	Frontend = 'Frontend',
+	Any = 'Any'
 }
 
 export type Contributor = {
@@ -45,11 +46,11 @@ export type Contributor = {
 };
 
 export enum Depoloy {
-	Android,
-	iOS,
-	AWS,
-	Azure,
-	GCP,
-	vultr,
-	OnPremise
+	Android = 'Android',
+	iOS = 'iOS',
+	AWS = 'AWS',
+	Azure = 'Azure',
+	GCP = 'GCP',
+	vultr = 'vultr',
+	OnPremise = 'OnPremise'
 }

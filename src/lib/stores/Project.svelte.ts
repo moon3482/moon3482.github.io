@@ -1,4 +1,4 @@
-import { type Project } from '../../types';
+import { ProjcetType, type Project } from '../../types';
 
 // 안전한 JSON 파싱 함수
 function safeJsonParse<T>(jsonString: string | undefined, fallback: T): T {
@@ -13,12 +13,24 @@ function safeJsonParse<T>(jsonString: string | undefined, fallback: T): T {
 	}
 }
 
+// 시크릿 JSON에는 projectType이 없으므로, 어느 환경변수에서 왔는지로 채운다.
+function loadProjects(jsonString: string | undefined, projectType: ProjcetType): Project[] {
+	return safeJsonParse<Project[]>(jsonString, []).map((project) => ({
+		...project,
+		projectType: project.projectType ?? projectType,
+		role: project.role ?? [],
+		depoloy: project.depoloy ?? []
+	}));
+}
+
 class ProjectStore {
 	productionProjects = $state<Project[]>(
-		safeJsonParse(import.meta.env.VITE_PRODUCTION_PROJECTS, [])
+		loadProjects(import.meta.env.VITE_PRODUCTION_PROJECTS, ProjcetType.Production)
 	);
-	sideProjects = $state<Project[]>(safeJsonParse(import.meta.env.VITE_SIDE_PROJECTS, []));
-	toyProjects = $state<Project[]>(safeJsonParse(import.meta.env.VITE_TOY_PROJECTS, []));
+	sideProjects = $state<Project[]>(
+		loadProjects(import.meta.env.VITE_SIDE_PROJECTS, ProjcetType.Side)
+	);
+	toyProjects = $state<Project[]>(loadProjects(import.meta.env.VITE_TOY_PROJECTS, ProjcetType.Toy));
 
 	projects = $derived([...this.productionProjects, ...this.sideProjects, ...this.toyProjects]);
 }

@@ -46,19 +46,19 @@
 			<div
 				class="absolute top-10 -right-13 w-50 rotate-45 transform bg-green-500 py-1 text-center text-xs font-semibold text-white"
 			>
-				{ProjcetType[project.projectType]}
+				{project.projectType}
 			</div>
 		{:else if project.projectType === ProjcetType.Side}
 			<div
 				class="absolute top-10 -right-13 w-50 rotate-45 transform bg-orange-500 py-1 text-center text-xs font-semibold text-white"
 			>
-				{ProjcetType[project.projectType]}
+				{project.projectType}
 			</div>
 		{:else}
 			<div
 				class="absolute top-10 -right-13 w-50 rotate-45 transform bg-amber-900 py-1 text-center text-xs font-semibold text-white"
 			>
-				{ProjcetType[project.projectType]}
+				{project.projectType}
 			</div>
 		{/if}
 	</div>

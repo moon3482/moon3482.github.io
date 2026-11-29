@@ -52,7 +52,7 @@
 			{#each project.depoloy as deploy}
 				{#if deploy !== Depoloy.Android && deploy !== Depoloy.iOS}
 					<span class="rounded-lg bg-slate-100 px-4 py-2 text-sm font-medium dark:bg-slate-700">
-						{Depoloy[deploy]}
+						{deploy}
 					</span>
 				{/if}
 			{/each}
