@@ -31,6 +31,6 @@
 	const ProjectComponent = $derived(getProjectComponent(project));
 </script>
 
-<FullScreenModal {onClose}>
+<FullScreenModal {onClose} label={project.title}>
 	<ProjectComponent {project} />
 </FullScreenModal>
