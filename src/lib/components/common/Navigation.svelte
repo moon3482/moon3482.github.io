@@ -46,6 +46,7 @@
 					darkSrc="/images/icon/New_Window_Icon_Dark.svg"
 					alt="open blog on new window icon"
 					size="size-5"
+					loading="eager"
 				/>
 			</span>
 		</a>
@@ -102,6 +103,7 @@
 					darkSrc="/images/icon/New_Window_Icon_Dark.svg"
 					alt="open blog on new window icon"
 					size="size-5"
+					loading="eager"
 				/>
 			</a>
 		</div>

@@ -12,6 +12,8 @@
 				<div class="flex items-center gap-3 rounded-lg bg-slate-100 p-3 dark:bg-slate-700">
 					{#if contributor.thumbnail}
 						<img
+							loading="lazy"
+							decoding="async"
 							src={contributor.thumbnail}
 							alt={contributor.name}
 							class="size-10 rounded-full object-cover"

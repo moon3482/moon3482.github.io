@@ -7,7 +7,13 @@
 				<span
 					class="text-md flex items-center justify-center gap-2 rounded-full bg-custom-jino-blue px-8 py-0.5 font-bold text-white"
 				>
-					<img class="size-6 rounded-full" src="/images/logo/Jino_Logo.png" alt="Jino Logo" />Jino
+					<img
+						loading="lazy"
+						decoding="async"
+						class="size-6 rounded-full"
+						src="/images/logo/Jino_Logo.png"
+						alt="Jino Logo"
+					/>Jino
 				</span>
 			</a>
 		</div>

@@ -14,6 +14,8 @@
 		<div class="flex flex-wrap gap-3">
 			{#if deployments.includes(Depoloy.Android)}
 				<img
+					loading="lazy"
+					decoding="async"
 					class="h-auto w-50"
 					src="/images/logo/Google_PlayStore_Badge_Logo.svg"
 					alt="Google Play Store"
@@ -22,6 +24,8 @@
 
 			{#if deployments.includes(Depoloy.iOS)}
 				<img
+					loading="lazy"
+					decoding="async"
 					class="h-auto w-50"
 					src="/images/logo/Apple_AppStore_Badge_Logo.svg"
 					alt="Apple App Store"

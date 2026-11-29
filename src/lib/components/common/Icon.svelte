@@ -8,7 +8,9 @@
 		alt,
 		enableDropShadow = false,
 		dropShadowColor = null,
-		url = null
+		url = null,
+		// 화면 아래쪽 아이콘이 대부분이라 기본은 lazy. 처음부터 보이는 고정 UI만 'eager'로 넘긴다.
+		loading = 'lazy' as 'lazy' | 'eager'
 	} = $props();
 	let imageSrc = $derived(themeStore.theme === 'dark' && darkSrc ? darkSrc : src);
 	const onLoadIcon = (imageElement: HTMLImageElement) => {
@@ -80,6 +82,8 @@
 		<img
 			class={size}
 			src={imageSrc}
+			{loading}
+			decoding="async"
 			{alt}
 			onload={(e) => onLoadIcon(e.currentTarget as HTMLImageElement)}
 		/>
@@ -88,6 +92,8 @@
 	<img
 		class={size}
 		src={imageSrc}
+		{loading}
+		decoding="async"
 		{alt}
 		onload={(e) => onLoadIcon(e.currentTarget as HTMLImageElement)}
 	/>

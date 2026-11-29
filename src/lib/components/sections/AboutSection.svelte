@@ -47,6 +47,8 @@
 		<!-- 사진 (모바일: 두번째, PC: 오른쪽) -->
 		<div class="relative h-[600px] w-full overflow-hidden md:h-[1200px] md:w-1/2">
 			<img
+				loading="lazy"
+				decoding="async"
 				class="h-full w-full scale-125 object-cover drop-shadow-[10px_8px_6px] drop-shadow-gray-800 md:scale-100"
 				src="/images/logo/main.png"
 				alt="logo"

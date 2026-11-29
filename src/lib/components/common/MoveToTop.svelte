@@ -9,6 +9,7 @@
 			src="/images/icon/Arrow_Up_Icon_Light.svg"
 			darkSrc="/images/icon/Arrow_Up_Icon_Dark.svg"
 			alt="MoveTopArrow"
+			loading="eager"
 		/>
 	</button>
 </div>

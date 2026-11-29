@@ -58,6 +58,8 @@
 					<div class="h-150 min-w-[280px] shrink-0 snap-center md:min-w-[320px]">
 						<div class="h-full">
 							<img
+								loading="lazy"
+								decoding="async"
 								src={image}
 								alt="{altPrefix} {index + 1}"
 								class="pointer-events-none h-full w-full object-contain"

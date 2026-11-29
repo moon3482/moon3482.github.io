@@ -35,6 +35,8 @@
 					target="_blank"
 				>
 					<img
+						loading="lazy"
+						decoding="async"
 						class="h-auto w-50"
 						src="/images/logo/Google_PlayStore_Badge_Logo.svg"
 						alt="Google Play Store"
@@ -48,6 +50,8 @@
 					target="_blank"
 				>
 					<img
+						loading="lazy"
+						decoding="async"
 						class="h-auto w-50"
 						src="/images/logo/Apple_AppStore_Badge_Logo.svg"
 						alt="Apple App Store"

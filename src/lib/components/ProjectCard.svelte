@@ -9,6 +9,8 @@
 >
 	<div class="relative m-2.5 h-75 overflow-hidden rounded-md text-white">
 		<img
+			loading="lazy"
+			decoding="async"
 			class="mx-auto h-full w-auto object-contain"
 			src={project.thumbnail}
 			alt="{project.title} thumbnail image"
@@ -23,11 +25,23 @@
 		</p>
 		<div class="mt-5 flex gap-2">
 			{#if project.depoloy.includes(Depoloy.Android)}
-				<img class="size-6" src="/images/logo/Google_PlayStore_Logo.svg" alt="" />
+				<img
+					loading="lazy"
+					decoding="async"
+					class="size-6"
+					src="/images/logo/Google_PlayStore_Logo.svg"
+					alt=""
+				/>
 			{/if}
 
 			{#if project.depoloy.includes(Depoloy.iOS)}
-				<img class="size-6" src="/images/logo/Apple_AppStore_Logo.svg" alt="" />
+				<img
+					loading="lazy"
+					decoding="async"
+					class="size-6"
+					src="/images/logo/Apple_AppStore_Logo.svg"
+					alt=""
+				/>
 			{/if}
 		</div>
 	</div>
